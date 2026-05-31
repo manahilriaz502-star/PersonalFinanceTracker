@@ -1,0 +1,15 @@
+# Personal Finance Tracker - Deployment Guide
+
+## Prerequisites
+* [cite_start]Windows OS (10 or 11) [cite: 20]
+* [cite_start].NET 8.0 SDK installed [cite: 24]
+* Visual Studio 2022 (with .NET Desktop Development Workload)
+
+## Local Installation & Setup Steps
+1. [cite_start]Clone or download this repository onto your local machine[cite: 20].
+2. [cite_start]Open this root directory folder and double-click `PersonalFinanceTracker.sln` to load the project in Visual Studio.
+3. [cite_start]Go to the top menu bar, select **Build** -> **Rebuild Solution** to automatically restore required SQLite packages[cite: 34].
+4. [cite_start]Press **F5** or click the green **Start** button to launch the application interface[cite: 24].
+
+## Database Migration
+[cite_start]The SQLite relational database file is entirely self-contained and pre-configured to initialize via dynamic relative application path definitions (`DatabaseHelper.GetConnection()`)[cite: 9, 20]. [cite_start]No external SQL server installations or migration script changes are required to test the code[cite: 20].
